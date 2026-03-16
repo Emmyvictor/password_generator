@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Password Generator</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Password Generator</h1>
+
+<div class="password-box">
+<input type="text" id="password" placeholder="Your password..." readonly>
+<button onclick="generatePassword()">Generate</button>
+</div>
+
+<div class="options">
+
+<label>
+<input type="checkbox" id="uppercase">
+Include Uppercase
+</label>
+
+<label>
+<input type="checkbox" id="numbers">
+Include Numbers
+</label>
+
+<label>
+<input type="checkbox" id="symbols">
+Include Symbols
+</label>
+
+</div>
+
+<div id="loader" class="loader"></div>
+
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
